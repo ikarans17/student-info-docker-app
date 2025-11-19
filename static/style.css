@@ -1,0 +1,63 @@
+:root{
+  --primary: #0d6efd;
+  --muted: #6c757d;
+  --bg1: linear-gradient(135deg, #f8f9ff 0%, #eef6ff 100%);
+  --card: rgba(255,255,255,0.8);
+}
+
+body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: var(--bg1); }
+
+.nav-glass{
+  background: linear-gradient(90deg, rgba(13,110,253,0.95), rgba(58,123,213,0.9));
+  box-shadow: 0 6px 18px rgba(13,110,253,0.08);
+  padding: 0.9rem 0;
+}
+
+.brand-title { font-weight: 700; color: #fff; letter-spacing: 0.2px; }
+
+.bg-gradient { min-height: 100vh; }
+
+.card.shadow-soft {
+  margin: 0.5rem 0 1.2rem;
+  border: none;
+  background: var(--card);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-head th {
+  background: rgba(13,110,253,0.08);
+  color: #073763;
+  padding: 1rem;
+  font-weight: 600;
+}
+
+.table tbody tr td {
+  padding: 1rem;
+  vertical-align: middle;
+}
+
+.search-input { max-width: 420px; }
+
+.grade-badge {
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+/* Grade color variants */
+.grade-a { background: #198754; }        /* green */
+.grade-a-plus, .grade-a_plus { background: #0b5ed7; }
+.grade-b { background: #0d6efd; }
+.grade-c { background: #fd7e14; }
+.grade-f, .grade-fail, .grade-fail { background: #dc3545; }
+
+/* small screens adjustments */
+@media (max-width: 768px) {
+  .search-input { max-width: 100%; }
+  .table-head th { font-size: 0.85rem; padding: 0.65rem; }
+  .table tbody tr td { padding: 0.65rem; font-size: 0.95rem; }
+}
